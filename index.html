@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <title>Jackson Electronics Registration Form</title>
+  <style>
+    body {
+      background-color: hsl(210, 100%, 76%); 
+      font-family: Arial, sans-serif;
+    }
+    .container {
+      width: 650px;
+      margin: 20px auto;
+      background-color: hsl(210, 100%, 76%);
+    }
+    
+    .logo {
+      background-color: hsl(183, 91%, 50%);
+      border: 2px solid black;
+      width: 300px;
+      margin: 10px auto;
+      text-align: center;
+      padding: 5px;
+      border-radius: 15px;
+      box-shadow: 5px 5px 4px rgba(0,0,0,0.5);
+    }
+    .logo hr {
+        border: none;
+        border-top: 5px solid black; 
+        width: 100%;                
+        margin: 0;        
+    }
+
+    .logo h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    h2 {
+      text-align: center;
+      margin: 33px 0;
+    }
+    p {
+      text-align: center;
+      margin-bottom: 3px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    hr {
+        border: none;              
+        border-top: 1px solid #999; 
+        margin: 10px 0;             
+    }
+    td {
+      padding: 5px;
+      vertical-align: top;
+    }
+    input[type=text], select, textarea {
+      border: 1px solid #000;
+      padding: 3px;
+    }
+    input[type=text], select {
+      width: 200px;
+    }
+    textarea {
+      width: 95%;
+    }
+    .buttons {
+      text-align: center;
+      margin-top: 10px;
+    }
+    input[type=submit], input[type=reset] {
+      border: 1px solid #000;
+      background-color: #eee;
+      padding: 3px 10px;
+      margin: 5px;
+    }
+  </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo">
+            <h1><i class="fa-solid fa-bolt"></i>Jackson<hr>Electronics</h1>
+        </div>
+
+
+        <h2>Registration Form</h2>
+        <p>Register your Jackson Electronics product here</p>
+
+   
+    
+      <table>
+
+            <tr>
+                <td>First Name:</td>
+                <td><nobr> <input type="text"> <nobr> Last Name: <nobr> <input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>Address #1:</td>
+                <td colspan="2"><input type="text" style="width: 95%;"></td>
+            </tr>
+
+            <tr>
+                <td>Address #2:</td>
+                <td colspan="2"><input type="text" style="width: 95%;"></td>
+            </tr>
+
+            <tr>
+                <td>City:</td>
+                <td><nobr> <input type="text"> <nobr> State: <nobr> <input type="text" style="width:60px"> Zip: <input type="text" style="width:80px"></td>
+            </tr>
+
+            <tr>
+                <td>Country:</td>
+                <td colspan="3"><input type="text" value="United States" style="width:200px;"></td>
+            </tr>
+
+             <tr>
+                <td colspan="4"><hr></td>
+            </tr>
+
+            <tr>
+                <td>Product:</td>
+                <td><select><option>ScanMaster</option></select></td>
+            </tr>
+
+            <tr>
+                <td><nobr>Date Purchased:</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>Serial #:</td>
+                <td><input type="text"></td>
+            </tr>
+
+            <tr>
+                <td>Used for:</td>
+                <td colspan="3">
+                    <span style="display:inline-block; margin-right:40px;">
+                        <input type="radio"> Home
+                        <br>
+                        <input type="radio"> Business
+                        <br>
+                        <input type="radio"> Government
+                    </span>
+
+                    <span style="display:inline-block; vertical-align:top;">
+                        <nobr><input type="radio"><nobr> Educational Institution
+                        <br>
+                        <input type="radio"> Other
+                    </span>
+                </td>
+            </tr>
+
+            <tr>
+                <td><nobr> System (check all that apply):</td>
+                <td colspan="3">
+                    <span style="display:inline-block; margin-right:40px;">
+                        <input type="checkbox"> Windows
+                        <br>
+                        <input type="checkbox"> Macintosh
+                    </span>
+
+                    <span style="display:inline-block;">
+                        <input type="checkbox"> UNIX
+                        <br>
+                        <input type="checkbox"> Other
+                    </span>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="4"><hr></td>
+            </tr>
+
+            <tr>
+                <td>Comments?:</td>
+                <td colspan="3"><textarea rows="5"></textarea></td>
+            </tr>
+
+      </table>
+
+      <div class="buttons">
+            <input type="submit" value="Click to register">
+            <input type="reset" value="Click to cancel">
+      </div>
+  
+    </div>
+</body>
+</html>
